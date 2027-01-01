@@ -44,18 +44,18 @@
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",
-    "@types/node": "^24.0.0",
+    "@types/node": "^26.6.12",
     "@types/pg": "^8.11.0",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "@typescript-eslint/eslint-plugin": "^8.72.1",
     "@typescript-eslint/parser": "^8.0.0",
-    "audit-ci": "^7.1.0",
+    "audit-ci": "^8.1.1",
     "drizzle-kit": "^0.31.11",
     "eslint": "^10.13.0",
     "jest": "^30.5.2",
     "pino-pretty": "^13.2.0",
     "ts-jest": "^29.4.15",
-    "typescript": "^6.0.0"
+    "typescript": "^7.1.2"
   }
 }
